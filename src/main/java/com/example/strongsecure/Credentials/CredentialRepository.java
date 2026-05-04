@@ -7,4 +7,6 @@ import java.util.List;
 public interface CredentialRepository extends JpaRepository<Credential,Long> {
 
     List<Credential> findByProjectProjectId(Long projectId);
+
+    List<Credential> findByProjectDepartmentDepartmentId(Long departmentId);
 }
