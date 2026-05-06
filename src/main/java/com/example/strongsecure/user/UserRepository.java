@@ -5,5 +5,5 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 
 @EnableJpaRepositories
 public interface UserRepository extends JpaRepository<User,Long> {
-
+    String findByUsername(String userName);
 }
