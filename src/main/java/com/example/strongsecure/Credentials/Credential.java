@@ -29,6 +29,9 @@ public class Credential {
     @ManyToOne(fetch=FetchType.LAZY)
     @JoinColumn(name= "project_id",nullable = false)
     private Project project;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "department_id", nullable = false)
+    private Department department;
     @Column(nullable = false)
     private String createdBy;
     private LocalDateTime createdAt;
